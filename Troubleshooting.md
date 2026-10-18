@@ -2,7 +2,9 @@
 
 ## Minecraft does not start
 
-- Check Minecraft **26.3**, NeoForge **26.3.0.76** and Java **25**.
+- For Minecraft **26.3**, use NeoForge **26.3.0.76** and Java **25**.
+- For Minecraft **1.21.1**, use NeoForge **21.1.259** and Java **21**.
+- Confirm the JAR filename matches your Minecraft version. See [Installation](Installation).
 - Keep only one RPG Animations JAR in the instance's `mods` folder.
 - Check optional mods for their own required dependencies and supported versions.
 - Include the relevant `logs/latest.log` and crash report when reporting the problem.

@@ -2,7 +2,7 @@
 
 RPG Animations works without optional animation, backpack or rendering mods. Optional integrations do not require you to install the entire list below.
 
-## Version references
+## Minecraft 26.3
 
 These are the project's recorded compatibility targets. Coverage varies by feature and setup; this is not a guarantee for every combination or shader pack.
 
@@ -16,6 +16,25 @@ These are the project's recorded compatibility targets. Coverage varies by featu
 | Iris | 1.11.7 |
 | Sophisticated Backpacks | 3.26.13.2209 |
 | Traveler's Backpack | 11.4.2 |
+
+## Minecraft 1.21.1
+
+The following exact versions were used in the combined 1.21.1 test profile.
+
+| Mod | Tested version |
+|---|---|
+| Better Combat | 2.4.0+1.21.1-neoforge |
+| Cloth Config API | 15.0.140+neoforge |
+| Sophisticated Backpacks | 1.21.1-3.26.12.2208 |
+| playerAnimator | 2.0.4+1.21.1-forge |
+| Sophisticated Core | 1.21.1-1.5.14.2413 |
+| Traveler's Backpack | 1.21.1-10.1.39 |
+| Sodium | mc1.21.1-0.6.13-neoforge |
+| First-person Model | 2.7.3 |
+| Not Enough Animations | 1.12.6 |
+| Iris Shaders | 1.8.12+1.21.1-neoforge |
+
+Version-specific coverage is listed separately. The Punchy profile below applies to the recorded 26.3 target.
 
 ## Punchy and Better Combat
 

@@ -6,6 +6,8 @@ Wake up in a new world, inspect a treasured find, stretch after a quiet moment a
 
 **By Shtark | Version 1.0.0**
 
+**Minecraft 26.3 and 1.21.1 | NeoForge**
+
 ---
 
 ## Start here
